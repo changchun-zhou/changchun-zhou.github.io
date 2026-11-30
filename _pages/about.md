@@ -34,7 +34,7 @@ My research builds effective AI hardware by aligning algorithms and silicon in b
 
 Three application domains — **Physical AI** (3D/4D point clouds and robotics), **Large Models** (LLMs and diffusion), and **Brain–Computer Interfaces**, plus an emerging line on **Verifiable AI** (zero-knowledge proofs) — share one cross-stack co-design loop, built on **chip agents** that carry designs from idea to measured silicon.
 
-<img src="images/research_overview.jpg?v=20261129f" alt="Research overview: Physical AI, Large Models, Brain-Computer Interfaces, and Verifiable AI, linked by cross-stack co-design, on a chip-agent foundation" width="92%">
+<img src="images/research_overview.jpg?v=20261129g" alt="Research overview: Physical AI, Large Models, Brain-Computer Interfaces, and Verifiable AI, linked by cross-stack co-design, on a chip-agent foundation" width="92%">
 
 
 # 🍀 Chip Gallery {#chip-gallery}
