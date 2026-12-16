@@ -150,6 +150,25 @@ k most relevant/maximum slots together with the most recent one, bounding cache 
 </div>
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ZKPU_arXiv2026.png' alt="ZKPU" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads](https://arxiv.org/abs/2610.27530)
+
+J. Ku, **<u>C. Zhou</u>**, J. Wu, S. Jeon, C. Guo, Y. Fu, B. Duan, D. Jeon, J. Rajendran, Y. Chen, and H. Li.
+
+*arXiv preprint arXiv:2610.27530*
+
+<details>
+<summary>Abstract</summary>
+Zero-knowledge proofs (ZKPs) have become a fundamental building block for privacy-preserving computation, blockchain systems, and verifiable machine learning. Modern ZKP protocols span two distinct families: curve-based protocols, which rely on large finite-field arithmetic, and hash-based protocols, which operate over native 64-bit fields. Existing hardware accelerators are specialized for one protocol family because they are built on operand-scanning Montgomery multiplication, resulting in fixed-width datapaths, poor utilization across heterogeneous operand widths, and limited scalability. This paper presents ZKPU, a Zero-Knowledge Processing Unit for heterogeneous ZKP workloads. ZKPU introduces a new compute paradigm by co-designing finely integrated product scanning (FIPS) Montgomery multiplication with a reconfigurable Twin Systolic Fabric (TSF), enabling modular multiplication at arbitrary widths in 64-bit increments. Combined with a fine-grained Deque buffer, on-chip twiddle-factor generator, and memory-efficient MSM preprocessing strategy, ZKPU provides a unified architecture for both curve-based and hash-based protocols. Evaluation using Groth16 and Plonky2 shows that ZKPU achieves up to 144× speedup for NTT, 13.6× for MSM, and approximately 7.2× end-to-end application speedup over state-of-the-art accelerators, while being the first architecture to efficiently support both protocol families on a single reconfigurable hardware platform.
+
+</details>
+
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IOT Journal 2023</div><img src='images/IOTJ.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -249,28 +268,37 @@ In this paper, A CMOS voltage reference (CVR) with two-stage self-biased stacked
 **[17]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">JSSC 2026</span> S. Qiu, X. Song, X. Song, **<u>C. Zhou</u>**, X. Song, J. Yang, W. Wang, Y. Yang, and H. Jiao; [PANDA: A Reconfigurable Seizure Prediction and Detection Neural Network Accelerator for Epilepsy Monitoring](https://ieeexplore.ieee.org/document/11570998/). In IEEE Journal of Solid-State Circuits (JSSC), 2026.
 {: style="margin-bottom:0.8em;"}
 
-**[18]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">ISCA 2025</span> F. Cheng, C. Guo, C. Wei, J. Zhang, **<u>C. Zhou</u>**, E. Hanson, J. Zhang, X. Liu, H. Li, and Y. Chen; [Ecco: Improving Memory Bandwidth and Capacity for LLMs via Entropy-Aware Cache Compression](https://dl.acm.org/doi/10.1145/3695053.3731024). In ACM International Symposium on Computer Architecture (ISCA), 2025.
+**[18]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">arXiv 2026</span> J. Ku, **<u>C. Zhou</u>**, J. Wu, S. Jeon, C. Guo, Y. Fu, B. Duan, D. Jeon, J. Rajendran, Y. Chen, and H. Li; [ZKPU: Zero-Knowledge Processing Unit for Heterogeneous Workloads](https://arxiv.org/abs/2610.27530). arXiv preprint arXiv:2610.27530, 2026.
 {: style="margin-bottom:0.8em;"}
 
-**[19]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TIM 2025</span> S. Qiu, W. Wang, **<u>C. Zhou</u>**, X. Song, J. Yang, and H. Jiao; [A Two-Stage Prediction + Detection Framework for Real-Time Epileptic Seizure Monitoring](https://ieeexplore.ieee.org/document/10950403/). In IEEE Transactions on Instrumentation and Measurement (TIM), 2025.
+**[19]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">arXiv 2026</span> Y. Fu, C. Guo, Z. Shao, B. Duan, C. Wei, H. Shan, T. Jiang, H. Ye, J. Ku, **<u>C. Zhou</u>**, H. Li, and Y. Chen; [Phantom: Temporal Caching for Diffusion Models](https://arxiv.org/abs/2611.06019). arXiv preprint arXiv:2611.06019, 2026.
 {: style="margin-bottom:0.8em;"}
 
-**[20]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">Symp. VLSI 2025</span> S. Qiu, X. Song, X. Song, **<u>C. Zhou</u>**, X. Song, J. Yang, W. Wang, Y. Yang, and H. Jiao; [PANDA: A 3.178 TOPS/W Reconfigurable Seizure Prediction ANd Detection Neural Network Accelerator for Epilepsy Monitoring](https://ieeexplore.ieee.org/document/11075036/). In IEEE Symposium on VLSI Technology and Circuits (Symp. VLSI), 2025.
+**[20]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">arXiv 2026</span> J. Ku, G. Zhou, J. Wu, J. Zhang, H. Shan, **<u>C. Zhou</u>**, J. Rajendran, Y. Chen, and H. Li; [SRE: Accelerating Zero-Knowledge Proofs via Scalar Redundancy Elimination in Multi-Scalar Multiplication](https://arxiv.org/abs/2610.27452). arXiv preprint arXiv:2610.27452, 2026.
 {: style="margin-bottom:0.8em;"}
 
-**[21]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TBioCAS 2025</span> C. Zhang, Z. Huang, **<u>C. Zhou</u>**, A. Qie, and X. Wang; [An Energy-Efficient Configurable 1-D CNN-Based Multi-Lead ECG Classification Coprocessor for Wearable Cardiac Monitoring Devices](https://ieeexplore.ieee.org/abstract/document/10844856). In IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), 2025.
+**[21]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">ISCA 2025</span> F. Cheng, C. Guo, C. Wei, J. Zhang, **<u>C. Zhou</u>**, E. Hanson, J. Zhang, X. Liu, H. Li, and Y. Chen; [Ecco: Improving Memory Bandwidth and Capacity for LLMs via Entropy-Aware Cache Compression](https://dl.acm.org/doi/10.1145/3695053.3731024). In ACM International Symposium on Computer Architecture (ISCA), 2025.
 {: style="margin-bottom:0.8em;"}
 
-**[22]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">BSPC 2025</span> C. Xie, S. Qiu, **<u>C. Zhou</u>**, X. Song, J. Yang, J. Huang, W. Wang, and H. Jiao; [Automatic epileptic seizure detection with an ultra lightweight 3D-CNN model](https://www.sciencedirect.com/science/article/pii/S1746809425007712). In Biomedical Signal Processing and Control (BSPC), 2025.
+**[22]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TIM 2025</span> S. Qiu, W. Wang, **<u>C. Zhou</u>**, X. Song, J. Yang, and H. Jiao; [A Two-Stage Prediction + Detection Framework for Real-Time Epileptic Seizure Monitoring](https://ieeexplore.ieee.org/document/10950403/). In IEEE Transactions on Instrumentation and Measurement (TIM), 2025.
 {: style="margin-bottom:0.8em;"}
 
-**[23]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">ISCAS 2024</span> C. Zhang, Z. Huang, Q. Cheng, **<u>C. Zhou</u>**, and X. Wang; [An Energy-Efficient Configurable Coprocessor Based on 1-D CNN for ECG Anomaly Detection](https://ieeexplore.ieee.org/abstract/document/10557838). In IEEE International Symposium on Circuits and Systems (ISCAS), 2024.
+**[23]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">Symp. VLSI 2025</span> S. Qiu, X. Song, X. Song, **<u>C. Zhou</u>**, X. Song, J. Yang, W. Wang, Y. Yang, and H. Jiao; [PANDA: A 3.178 TOPS/W Reconfigurable Seizure Prediction ANd Detection Neural Network Accelerator for Epilepsy Monitoring](https://ieeexplore.ieee.org/document/11075036/). In IEEE Symposium on VLSI Technology and Circuits (Symp. VLSI), 2025.
 {: style="margin-bottom:0.8em;"}
 
-**[24]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TCSVT 2024</span> Y. Fu, **<u>C. Zhou</u>**, T. Huang, E. Han, Y. He, and H. Jiao; [SoftAct: A High-Precision Softmax Architecture for Transformers with Nonlinear Functions Support](https://ieeexplore.ieee.org/document/10495359/). In IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2024.
+**[24]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TBioCAS 2025</span> C. Zhang, Z. Huang, **<u>C. Zhou</u>**, A. Qie, and X. Wang; [An Energy-Efficient Configurable 1-D CNN-Based Multi-Lead ECG Classification Coprocessor for Wearable Cardiac Monitoring Devices](https://ieeexplore.ieee.org/abstract/document/10844856). In IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), 2025.
 {: style="margin-bottom:0.8em;"}
 
-**[25]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TCSVT 2023</span> M. Liu, **<u>C. Zhou</u>**, S. Qiu, Y. He, and H. Jiao; [CNN Accelerator at the Edge with Adaptive Zero Skipping and Sparsity-Driven Data Flow](https://ieeexplore.ieee.org/abstract/document/10122694/). In IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2023.
+**[25]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">BSPC 2025</span> C. Xie, S. Qiu, **<u>C. Zhou</u>**, X. Song, J. Yang, J. Huang, W. Wang, and H. Jiao; [Automatic epileptic seizure detection with an ultra lightweight 3D-CNN model](https://www.sciencedirect.com/science/article/pii/S1746809425007712). In Biomedical Signal Processing and Control (BSPC), 2025.
+{: style="margin-bottom:0.8em;"}
+
+**[26]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">ISCAS 2024</span> C. Zhang, Z. Huang, Q. Cheng, **<u>C. Zhou</u>**, and X. Wang; [An Energy-Efficient Configurable Coprocessor Based on 1-D CNN for ECG Anomaly Detection](https://ieeexplore.ieee.org/abstract/document/10557838). In IEEE International Symposium on Circuits and Systems (ISCAS), 2024.
+{: style="margin-bottom:0.8em;"}
+
+**[27]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TCSVT 2024</span> Y. Fu, **<u>C. Zhou</u>**, T. Huang, E. Han, Y. He, and H. Jiao; [SoftAct: A High-Precision Softmax Architecture for Transformers with Nonlinear Functions Support](https://ieeexplore.ieee.org/document/10495359/). In IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2024.
+{: style="margin-bottom:0.8em;"}
+
+**[28]** <span style="display:inline-block;background:#3b6fc4;color:#fff;font-family:Menlo,Consolas,monospace;font-size:.82em;padding:0 9px;border-radius:999px;line-height:1.6;">TCSVT 2023</span> M. Liu, **<u>C. Zhou</u>**, S. Qiu, Y. He, and H. Jiao; [CNN Accelerator at the Edge with Adaptive Zero Skipping and Sparsity-Driven Data Flow](https://ieeexplore.ieee.org/abstract/document/10122694/). In IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2023.
 {: style="margin-bottom:0.8em;"}
 
 
