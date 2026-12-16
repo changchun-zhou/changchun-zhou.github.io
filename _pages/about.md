@@ -44,7 +44,6 @@ Three application domains — **Physical AI** (3D/4D point clouds and robotics),
 
 # 📝 Selected Publications {#publications}
 
-*Lead-author work across chips, architectures, and algorithms.* 
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge" style="background-color:#c8102e;">ISSCC 2027</div><img src='images/ISSCC2027_Fornax.jpg' alt="Fornax ISSCC 2027" width="100%"></div></div>
