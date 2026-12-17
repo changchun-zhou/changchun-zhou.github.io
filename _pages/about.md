@@ -72,25 +72,6 @@ Three application domains — **Physical AI** (3D/4D point clouds and robotics),
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR2027_PyraQuant.png' alt="PyraQuant ICLR 2027" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[PyraQuant: Spatial Mixed-Precision Quantization for High-Resolution Diffusion Models](https://openreview.net/forum?id=dpcP5dlK9P)
-
-Z. Xu\*, K. Fang\*, H. Ye, Y. Fu, Y. Zhong, J. Ku, Z. Guo, J. Luo, **<u>C. Zhou</u>#**, H. Li, and Y. Chen. (**\*Equal Contribution, #Corresponding Author**)
-
-*International Conference on Learning Representations (**ICLR**) (Accepted)*
-
-<details>
-<summary>Abstract</summary>
-High-resolution diffusion generation remains expensive because denoising cost grows rapidly with image resolution. Progressive generation reduces this cost by first generating at a low resolution and then progressively increasing the resolution, while existing diffusion quantization methods mainly allocate precision across layers, channels, or denoising steps without exploiting the stage-wise and spatial structure of this process. We find that progressive refinement exhibits two forms of non-uniformity: quantization tolerance varies across resolution stages, and refinement changes differ across spatial regions. Based on these observations, we propose PyraQuant, a training-free precision allocation framework for quantized progressive diffusion models. PyraQuant keeps the base quantizer at the lowest resolution. At each subsequent resolution transition, it assigns each region a precision according to how much it changes, carrying these decisions to the next resolution. The lower-precision configuration is derived directly from the original quantized representation without additional calibration or model copies, and regions requiring limited refinement reuse cached predictions. Experiments show that on FLUX.1-schnell with the SVDQuant W4A4 base quantizer, PyraQuant reduces effective precision from 4.48 to 2.00 bits while maintaining comparable generation quality, and achieves a 1.81× end-to-end speedup on UltraHR-eval4K.
-
-</details>
-
-</div>
-</div>
-
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge" style="background-color:#c8102e;">ISSCC 2025</div><img src='images/ISSCC_Nebula.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -141,6 +122,25 @@ Y. Fu, H. Ye, C. Guo#, J. Zhang, Q. Wang, Y. Lin, **<u>C. Zhou</u>#**, H. Li, an
 <details>
 <summary>Abstract</summary>
 Point-based Neural Networks (PNNs) have become a key approach for point cloud processing. However, a core operation in these models, Farthest Point Sampling (FPS), often introduces significant inference latency, especially for large-scale processing. Despite existing CUDA- and hardware-level optimizations, FPS remains a major bottleneck due to exhaustive computations across multiple network layers in PNNs, which hinders scalability.Through systematic analysis, we identify three substantial redundancies in FPS, including unnecessary full-cloud computations, redundant late-stage iterations, and predictable inter-layer outputs that make later FPS computations avoidable. To address these, we propose FlashFPS, a hardware-agnostic, plug-and-play framework for FPS acceleration, composed of FPS-Prune and FPS-Cache. FPS-Prune introduces candidate pruning and iteration pruning to reduce redundant computations in FPS while preserving sampling quality, and FPS-Cache eliminates layer-wise redundancy via cache-and-reuse. Integrated into existing CUDA libraries and state-of-the-art PNN accelerators, FlashFPS achieves 5.16× speedup over the standard CUDA baseline on GPU and 2.69× on PNN accelerators, with negligible accuracy loss, enabling efficient and scalable PNN inference.
+
+</details>
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR2027_PyraQuant.png' alt="PyraQuant ICLR 2027" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[PyraQuant: Spatial Mixed-Precision Quantization for High-Resolution Diffusion Models](https://openreview.net/forum?id=dpcP5dlK9P)
+
+Z. Xu\*, K. Fang\*, H. Ye, Y. Fu, Y. Zhong, J. Ku, Z. Guo, J. Luo, **<u>C. Zhou</u>#**, H. Li, and Y. Chen. (**\*Equal Contribution, #Corresponding Author**)
+
+*International Conference on Learning Representations (**ICLR**) (Accepted)*
+
+<details>
+<summary>Abstract</summary>
+High-resolution diffusion generation remains expensive because denoising cost grows rapidly with image resolution. Progressive generation reduces this cost by first generating at a low resolution and then progressively increasing the resolution, while existing diffusion quantization methods mainly allocate precision across layers, channels, or denoising steps without exploiting the stage-wise and spatial structure of this process. We find that progressive refinement exhibits two forms of non-uniformity: quantization tolerance varies across resolution stages, and refinement changes differ across spatial regions. Based on these observations, we propose PyraQuant, a training-free precision allocation framework for quantized progressive diffusion models. PyraQuant keeps the base quantizer at the lowest resolution. At each subsequent resolution transition, it assigns each region a precision according to how much it changes, carrying these decisions to the next resolution. The lower-precision configuration is derived directly from the original quantized representation without additional calibration or model copies, and regions requiring limited refinement reuse cached predictions. Experiments show that on FLUX.1-schnell with the SVDQuant W4A4 base quantizer, PyraQuant reduces effective precision from 4.48 to 2.00 bits while maintaining comparable generation quality, and achieves a 1.81× end-to-end speedup on UltraHR-eval4K.
 
 </details>
 
